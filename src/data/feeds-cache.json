@@ -1,125 +1,557 @@
 {
-  "generatedAt": "2026-12-01T13:17:02.225Z",
+  "generatedAt": "2026-12-02T19:22:40.907Z",
   "items": [
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "AI 产品上线后，第一批用户从哪里来？",
-      "link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "link": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T18:59:59.000Z"
+      "date": "2026-12-02T23:03:20.000Z"
     },
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
-      "link": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T16:55:05.000Z"
+      "date": "2026-12-02T19:47:37.000Z"
     },
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
-      "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+      "title": "云计算的客户，正在从人变成 Agent",
+      "link": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T15:29:12.000Z"
+      "date": "2026-12-02T19:39:57.000Z"
     },
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
-      "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T15:02:17.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
-      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T14:11:12.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
-      "link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T14:00:00.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1",
-      "link": "https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T13:48:03.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B",
-      "link": "https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T13:45:08.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
-      "link": "https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T13:00:00.000Z"
+      "date": "2026-12-02T19:27:38.000Z"
     },
     {
       "source": "Hacker News",
       "tag": "ai",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 64 # Comments: 25",
-      "date": "2026-12-01T12:13:00.000Z"
+      "title": "Truss: A programming language optimized for agent-written software",
+      "link": "https://github.com/finiteloop/truss",
+      "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 11 # Comments: 2",
+      "date": "2026-12-02T18:51:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "link": "https://jonchurch.com/npm-global-trend/",
+      "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 8 # Comments: 1",
+      "date": "2026-12-02T18:45:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Zig gets improved float parser/formatter",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 19 # Comments: 0",
+      "date": "2026-12-02T18:42:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 39 # Comments: 7",
+      "date": "2026-12-02T18:38:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "OverTheWire War Games",
+      "link": "https://overthewire.org/wargames/",
+      "summary": "Article URL: https://overthewire.org/wargames/ Comments URL: https://news.ycombinator.com/item?id=50733228 Points: 7 # Comments: 0",
+      "date": "2026-12-02T18:23:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "AI Adoption Is an Org Design Problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 6 # Comments:",
+      "date": "2026-12-02T18:22:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Kagi Us-East4 Outage",
+      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "summary": "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 Comments URL: https://news.ycombinator.com/item?id=50733106 Points: 52 # Comments: 4",
+      "date": "2026-12-02T18:17:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Meta Announces IRL App",
+      "link": "https://irl.meta.com/",
+      "summary": "Article URL: https://irl.meta.com/ Comments URL: https://news.ycombinator.com/item?id=50732953 Points: 10 # Comments: 1",
+      "date": "2026-12-02T18:07:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The end of freelance web development",
+      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 92 # Comments: 63",
+      "date": "2026-12-02T18:00:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Subminute CI",
+      "link": "https://engineering.moab.com/posts/subminute-ci/",
+      "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 75 # Comments: 22",
+      "date": "2026-12-02T17:54:06.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "How I Made a RISC-V CPU in Minecraft",
+      "link": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+      "summary": "Article URL: https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/ Comments URL: https://news.ycombinator.com/item?id=50732698 Points: 6 #",
+      "date": "2026-12-02T17:49:36.000Z"
     },
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "支持 200 多项服务，CloudFormation 测试通过率却不到五分之一：AWS Emulator 能替代 LocalStack 吗？",
-      "link": "https://www.infoq.cn/article/IN2duNcU6q4e1E8pRv8Q?utm_source=rss&utm_medium=article",
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T12:00:00.000Z"
+      "date": "2026-12-02T17:48:08.000Z"
     },
     {
       "source": "Hacker News",
       "tag": "ai",
-      "title": "Baggins End",
-      "link": "https://www.bagginsend.net/",
-      "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 18 # Comments: 8",
-      "date": "2026-12-01T11:48:09.000Z"
+      "title": "Fortnite is now available on Linux through Proton",
+      "link": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "summary": "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032 Comments URL: https://news.ycombinator.com/item?id=50732593 Points: 57 # Comments: 13",
+      "date": "2026-12-02T17:42:25.000Z"
     },
     {
       "source": "Hacker News",
       "tag": "ai",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "link": "https://draftmux.raine.dev/",
-      "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 32 # Comments: 9",
-      "date": "2026-12-01T11:29:50.000Z"
+      "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+      "summary": "Article URL: https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8 Comments URL: https://news.ycombinator.com/item?id=50732321 Point",
+      "date": "2026-12-02T17:24:35.000Z"
     },
     {
       "source": "Hacker News",
       "tag": "ai",
-      "title": "Goals don't work. Rely on your values",
-      "link": "https://adam.ci/train/goals-do-not-work/",
-      "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 50 # Comments: 15",
-      "date": "2026-12-01T11:00:09.000Z"
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ Comments URL: https://news.ycombinat",
+      "date": "2026-12-02T17:13:01.000Z"
     },
     {
       "source": "AI 前线",
       "tag": "ai",
-      "title": "GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量",
-      "link": "https://www.infoq.cn/article/2lD2HAAcxyIiD3tkx6KI?utm_source=rss&utm_medium=article",
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
-      "date": "2026-12-01T11:00:00.000Z"
+      "date": "2026-12-02T17:04:31.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "玩家在 Steam 上减少原价购买游戏",
+      "link": "https://www.solidot.org/story?sid=86058",
+      "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 St",
+      "date": "2026-12-02T16:49:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "summary": "Article URL: https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings Comments URL: https://news.ycombinator.com/item?id=50731700 Poin",
+      "date": "2026-12-02T16:47:26.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+      "link": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T16:22:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ Comments URL: https://news.ycombinator.com/item",
+      "date": "2026-12-02T16:20:23.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "AI 'prepping' for the medium term",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 117 # Comments: 139",
+      "date": "2026-12-02T16:04:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-crypto",
+      "date": "2026-12-02T15:52:27.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "link": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "summary": "Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/ Comments URL: https://news.ycombinator.com/item?id=50730725 Points: 49 # C",
+      "date": "2026-12-02T15:51:19.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+      "link": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T15:49:12.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+      "link": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T15:43:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.yco",
+      "date": "2026-12-02T15:41:51.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+      "link": "https://www.solidot.org/story?sid=86057",
+      "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下",
+      "date": "2026-12-02T15:21:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "教师在帮助学生解难题上优于 AI",
+      "link": "https://www.solidot.org/story?sid=86056",
+      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅",
+      "date": "2026-12-02T14:58:23.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "语音大模型调用量增长背后，企业的语音需求变了",
+      "link": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T14:03:13.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Discord 采用 Zed 的 GPU 加速渲染框架，使用 Rust 重写桌面与移动端客户端",
+      "link": "https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T14:00:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+      "link": "https://www.solidot.org/story?sid=86055",
+      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重",
+      "date": "2026-12-02T13:08:29.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "LinkedIn 借助 Apache Celeborn 将 Spark 每日 Shuffle 拉取失败量从 750 降至 20",
+      "link": "https://www.infoq.cn/article/8UYHRlc2NzqMbquWJxcU?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T13:00:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "13% 的肺癌患者从未吸过烟",
+      "link": "https://www.solidot.org/story?sid=86054",
+      "summary": "对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非西的亚裔 3,964 人，非西黑人 12,191 人，非西白人 83,284 人",
+      "date": "2026-12-02T12:47:46.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR",
+      "link": "https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+      "link": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T11:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！",
+      "link": "https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:39:21.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率",
+      "link": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:38:46.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "2026 年美国人口预计历史上首次减少",
+      "link": "https://www.solidot.org/story?sid=86053",
+      "summary": "美国在 2026 年很可能出现史上首次人口萎缩。受特朗普移民政策的影响，人口转折点将比以前预测的提前数十年到来。2023 年美国人口普查局曾预测，美国人口要到 2081 年才会开始萎缩。根据美国企业研究所和布鲁金斯学会对人口流动的最新分析，2026 年美国预计将净减少 61.5 万名移民。即便出生人数仍多于死亡人数，到",
+      "date": "2026-12-02T10:37:25.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+      "link": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:28:44.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "AI 越来越强，为什么你的 AI 项目还在推倒重来？",
+      "link": "https://www.infoq.cn/article/j8ERUAmIZqBHeOeNHymi?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:19:33.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "以前修图靠手艺，现在还能靠小艺？",
+      "link": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "带上 AI 摄影搭子小艺，开启一天广州街拍。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T10:06:36.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
+      "link": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
+      "link": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "密码学要完了，你的密码也要完了｜附防范指南",
+      "link": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "对我们来说，改掉简单密码才是正经事 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T09:52:27.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
+      "link": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "是智能怀表，还是电子宠物？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T09:44:03.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
+      "link": "https://www.solidot.org/story?sid=86052",
+      "summary": "欧盟哥白尼气候变化服务中心（C3S）的数据显示，11 月 1 日至 29 日全球平均地表气温比工业化前水平高 2.05℃，使该月成为首个全球平均气温较工业化前水平高出 2℃ 的月份。11 月连续 11 天气温都比工业化前水平高 2℃，其中 11 月 28 日创下比工业化前水平高 2.3℃ 的新温度异常纪录。有记录以来最",
+      "date": "2026-12-02T09:35:02.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "link": "https://sspai.com/post/119918",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
+      "date": "2026-12-02T09:31:00.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+      "link": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "旗舰模型也要卷能效比 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T09:01:18.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+      "link": "https://www.solidot.org/story?sid=86051",
+      "summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.9",
+      "date": "2026-12-02T08:45:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "亚马逊发布其首个开放权重模型 Ergo",
+      "link": "https://www.solidot.org/story?sid=86048",
+      "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出",
+      "date": "2026-12-02T07:13:10.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "link": "https://sspai.com/post/84574",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
+      "date": "2026-12-02T06:55:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "沃伦·巴菲特去世，享年 96 岁",
+      "link": "https://www.solidot.org/story?sid=86047",
+      "summary": "伯克希尔·哈撒韦宣布其最大股东和前 CEO 沃伦·巴菲特（Warren Buffett）于 12 月 1 日去世，享年 96 岁。有奥马哈先知（Oracle of Omaha）之称的巴菲特凭借严谨的长期价值投资理念，积累了逾 1600 亿美元的个人财富。他留下的一句广为人知的投资信念是：“我们最喜欢的持有期限是永远。”",
+      "date": "2026-12-02T06:38:47.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Michael Caine 爵士去世，享年 93 岁",
+      "link": "https://www.solidot.org/story?sid=86046",
+      "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules",
+      "date": "2026-12-02T05:48:30.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+      "link": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T04:12:28.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "link": "https://sspai.com/post/119867",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
+      "date": "2026-12-02T03:37:05.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+      "link": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "究竟会是美好重现还是东施效颦？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T02:21:39.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+      "link": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "再见，股神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-02T01:50:37.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "link": "https://sspai.com/post/119902",
+      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
+      "date": "2026-12-02T00:56:16.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+      "link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fold 涨价 1000 元，起售价调至 11999 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-01T23:51:55.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "室内环境富含微塑料和纳米塑料",
+      "link": "https://www.solidot.org/story?sid=86045",
+      "summary": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识",
+      "date": "2026-12-01T14:45:44.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+      "link": "https://www.solidot.org/story?sid=86044",
+      "summary": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒",
+      "date": "2026-12-01T14:17:12.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+      "link": "https://www.solidot.org/story?sid=86043",
+      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使",
+      "date": "2026-12-01T13:10:07.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "中餐进入非遗名单",
+      "link": "https://www.solidot.org/story?sid=86042",
+      "summary": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中",
+      "date": "2026-12-01T12:51:43.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "牛津的 2026 年年度单词是 slopaganda",
+      "link": "https://www.solidot.org/story?sid=86041",
+      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和",
+      "date": "2026-12-01T12:49:07.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
+      "link": "https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "运动是生活的一部分，而生活远比运动辽阔。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-01T12:00:14.000Z"
     },
     {
       "source": "爱范儿",
@@ -130,52 +562,12 @@
       "date": "2026-12-01T10:54:11.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
-      "link": "https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T10:43:19.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "智能体系统的风险归因与防御｜AICon北京",
-      "link": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T10:00:00.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Cloudflare 的后量子 GeoKey Manager 进入封闭测试阶段，暂不支持基于属性加密",
-      "link": "https://www.infoq.cn/article/CYZFjG3K0zKY5Wb7CWf8?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T10:00:00.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Rust 版本号迈入三位数，等了十年的Never类型终于落地",
-      "link": "https://www.infoq.cn/article/HpY0MsOXewp2AhGzWXyV?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T09:58:50.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
       "link": "https://www.solidot.org/story?sid=86040",
       "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇",
       "date": "2026-12-01T09:58:26.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": ".NET MAUI 11 默认改用 CoreCLR，Android x86 支持退场：升级要注意什么？",
-      "link": "https://www.infoq.cn/article/9hD4HayGOLc0XKS1kNQk?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T09:35:47.000Z"
     },
     {
       "source": "爱范儿",
@@ -194,44 +586,12 @@
       "date": "2026-12-01T09:08:45.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？",
-      "link": "https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T09:00:00.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
       "link": "https://www.solidot.org/story?sid=86038",
       "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivas",
       "date": "2026-12-01T08:58:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Hetzner Inference API",
-      "link": "https://www.hetzner.com/ai/inference-api/",
-      "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 277 # Comments: 99",
-      "date": "2026-12-01T08:51:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Bob's Company",
-      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 243 # Comments: 136",
-      "date": "2026-12-01T08:46:34.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "产品缺客户？企业缺产品？极客绽放加速器全球招募启动！",
-      "link": "https://www.infoq.cn/article/xzBbxz7LttgXmpbMLcxV?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-01T08:18:00.000Z"
     },
     {
       "source": "Solidot",
@@ -256,22 +616,6 @@
       "link": "https://www.solidot.org/story?sid=86036",
       "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美",
       "date": "2026-12-01T06:51:31.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "火星陨石中发现石榴石",
-      "link": "https://www.solidot.org/story?sid=86035",
-      "summary": "在藏于加拿大皇家安大略博物馆的一颗火星陨石内部，科学家意外挖出了一座微观尺度的地质宝库。研究团队在分析编号为 NWA 8171 的火星陨石时，于一块比罂粟籽还要微小的岩石碎片中，首度发现了几颗极为罕见的石榴石晶粒。这不仅是人类历史上第一次在火星样本中确认石榴石的存在，更为这颗红色行星的古老地质史抛出了一连串耐人寻味的谜",
-      "date": "2026-12-01T06:05:19.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "TikTok 上的反疫苗阴谋论",
-      "link": "https://www.solidot.org/story?sid=86034",
-      "summary": "西班牙研究人员分析了 TikTok 上的西班牙语反疫苗阴谋论。将疫苗视为生物武器、声称精英阶层企图借此控制人口，或是宣扬制药行业为牟取暴利而隐瞒真相——这些都是研究团队在分析 TikTok 反疫苗视频时发现的典型阴谋论。研究人员指出，分析西方富裕社会中的反疫苗现象，不仅有助于剖析社会极化与反科学话语，还能帮助理解诸如“",
-      "date": "2026-12-01T05:45:59.000Z"
     },
     {
       "source": "爱范儿",
@@ -306,52 +650,12 @@
       "date": "2026-12-01T03:10:14.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "link": "https://blog.cloudflare.com/open-clairic/",
-      "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 209 # Comments: 44",
-      "date": "2026-12-01T03:08:58.000Z"
-    },
-    {
       "source": "少数派",
       "tag": "tech",
       "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
       "link": "https://sspai.com/post/119006",
       "summary": "你可能没见过的联想掌上电脑。查看全文",
       "date": "2026-12-01T02:58:45.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Post-quantum cryptography is still safe",
-      "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "summary": "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 159 # Comments: 29",
-      "date": "2026-12-01T01:34:31.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 219 # C",
-      "date": "2026-12-01T00:50:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-      "link": "https://retrocomputing.stackexchange.com/questions/15611",
-      "summary": "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 109 # Comments: 34",
-      "date": "2026-12-01T00:27:51.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-      "link": "https://sspai.com/post/119840",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
-      "date": "2026-12-01T00:21:28.000Z"
     },
     {
       "source": "爱范儿",
@@ -362,46 +666,6 @@
       "date": "2026-12-01T00:02:34.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "link": "https://adventofpuzzles.io/",
-      "summary": "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 280 # Comments: 65",
-      "date": "2026-12-01T00:01:11.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinat",
-      "date": "2026-11-30T23:00:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombin",
-      "date": "2026-11-30T22:58:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "link": "https://cirg.org/statements/1/",
-      "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 717 # Comments: 361",
-      "date": "2026-11-30T22:55:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "link": "https://bel.belfortlabs.com/",
-      "summary": "Article URL: https://bel.belfortlabs.com/ Comments URL: https://news.ycombinator.com/item?id=50707490 Points: 212 # Comments: 84",
-      "date": "2026-11-30T22:27:19.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
@@ -410,108 +674,12 @@
       "date": "2026-11-30T22:16:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Writing a paper is no longer a signal",
-      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 287 # ",
-      "date": "2026-11-30T21:27:13.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "link": "https://usb2shell.com/",
-      "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 311 # Comments: 136",
-      "date": "2026-11-30T21:26:04.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "link": "https://www.crowdgpt.net/",
-      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 512 # Comments: 195",
-      "date": "2026-11-30T19:48:01.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-      "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.yco",
-      "date": "2026-11-30T18:56:37.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "summary": "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 275 # Com",
-      "date": "2026-11-30T18:49:06.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-      "link": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-11-30T18:10:11.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
-      "link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-11-30T17:45:16.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
-      "link": "https://www.solidot.org/story?sid=86033",
-      "summary": "越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 ",
-      "date": "2026-11-30T15:25:13.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "罕见基因突变对身高影响最多高达 17 厘米",
-      "link": "https://www.solidot.org/story?sid=86032",
-      "summary": "美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。为系统探究罕见",
-      "date": "2026-11-30T14:40:02.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "加纳金融系统在遭网络攻击后限制取款",
-      "link": "https://www.solidot.org/story?sid=86031",
-      "summary": "在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。央行以及网络安全部门表示正在评估局势，致力于恢复各项服务。银行已被要求延长营业时间，以缓解金融机构所面临的压力。受网络攻击影响，数字支付服务中断数日，很多客户无法访问其账户。央行表示，客户资金未遭到篡改",
-      "date": "2026-11-30T14:33:21.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "L3 级架构，是长期主义的起点",
       "link": "https://www.ifanr.com/1696749?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "好的智能汽车，不该只在发布会上「聪明」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-11-30T12:08:06.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "新百伦日本逾 370 万客户信息泄露",
-      "link": "https://www.solidot.org/story?sid=86030",
-      "summary": "新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客",
-      "date": "2026-11-30T11:14:09.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "韩国交易所上市信息公示系统被入侵",
-      "link": "https://www.solidot.org/story?sid=86029",
-      "summary": "韩国交易所发布公告称，交易所上市信息公示系统本月 27 日前后被植入恶意代码，导致该所登记保存的部分个人信息泄露。此次泄露的信息包括姓名、公司电话号码，共涉及 138 人。韩国交易所得知情况后，立即切断相关访问途径，并对系统漏洞进行检查，同时通过电子邮件等方式逐一通知受害人员。上市信息公示系统是上市公司录入并提交重大经",
-      "date": "2026-11-30T10:58:24.000Z"
     },
     {
       "source": "少数派",
@@ -530,36 +698,12 @@
       "date": "2026-11-30T09:30:26.000Z"
     },
     {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "微软将弃用其 Telnet 应用",
-      "link": "https://www.solidot.org/story?sid=86028",
-      "summary": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY",
-      "date": "2026-11-30T08:45:09.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
       "link": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "vibe coding 的终点，是代码生成一切 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-11-30T08:34:20.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "RuneScape 用户密码泄露",
-      "link": "https://www.solidot.org/story?sid=86027",
-      "summary": "网游《RuneScape》开发商 Jagex 披露其系统遭到未经授权的访问，玩家的电邮、哈希密码和身份验证令牌泄露。Jagex 未披露有多少玩家受到影响。《RuneScape》系列游戏有逾 3 亿玩家账号。Jagex 称玩家游戏数据和支付信息等敏感信息未泄露。在发现遭到入侵之后，Jagex 短暂关闭了游戏服务器，重置了",
-      "date": "2026-11-30T08:07:47.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
-      "link": "https://www.solidot.org/story?sid=86026",
-      "summary": "天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温",
-      "date": "2026-11-30T07:22:51.000Z"
     },
     {
       "source": "少数派",
@@ -570,156 +714,12 @@
       "date": "2026-11-30T06:57:52.000Z"
     },
     {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
-      "link": "https://www.solidot.org/story?sid=86025",
-      "summary": "B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《T",
-      "date": "2026-11-30T06:51:00.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
       "link": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "AI 创作的下个阶段，不只是要更快的生成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-11-30T06:25:24.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "Google 因违规暂停比利时的数据中心项目建设",
-      "link": "https://www.solidot.org/story?sid=86024",
-      "summary": "Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Google 未取得相应的规划许可，属于严重违规。Google 在一份声明中表示：“我们在比利时开展业务超过 15 年，始终致力于遵守当地法律。”据当地媒体报道，Goo",
-      "date": "2026-11-30T05:57:05.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "link": "https://sspai.com/post/119533",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "date": "2026-11-30T03:13:36.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
-      "link": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-30T00:32:59.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "link": "https://sspai.com/post/119766",
-      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "date": "2026-11-29T23:29:35.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "天文学家在月球表面下发现巨大隧道证据",
-      "link": "https://www.solidot.org/story?sid=86022",
-      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NAS",
-      "date": "2026-11-29T12:44:08.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
-      "link": "https://www.solidot.org/story?sid=86021",
-      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的",
-      "date": "2026-11-29T12:00:22.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "link": "https://sspai.com/post/119133",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "date": "2026-11-29T07:54:33.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "图书作者指控英伟达做种盗版电子书",
-      "link": "https://www.solidot.org/story?sid=86020",
-      "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容",
-      "date": "2026-11-28T15:37:07.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
-      "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-28T15:09:52.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-      "link": "https://www.solidot.org/story?sid=86019",
-      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 A",
-      "date": "2026-11-28T15:03:53.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
-      "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-28T14:49:04.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
-      "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-28T14:13:03.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
-      "link": "https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "奥迪也拥有了他们的「大 9 系」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-28T05:01:54.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
-      "link": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-28T00:50:17.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
-      "link": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "新世代的宝马，依旧是「驾驶者之车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-27T16:41:37.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
-      "link": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "生活方式，可大可小。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-27T15:29:34.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
-      "link": "https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "十年前为中国造大空间，十年后用中国场景定义全球车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-11-27T12:20:17.000Z"
     },
     {
       "source": "阮一峰的网络日志",
