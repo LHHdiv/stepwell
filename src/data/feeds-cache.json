@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-04T12:12:40.882Z",
+  "generatedAt": "2026-12-05T05:23:59.052Z",
   "items": [
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-05T11:09:13.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-05T11:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-05T04:00:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html Comments URL: https://news.ycombinator.com/item?id=50770069 Points: 28 ",
+      "date": "2026-12-05T03:53:54.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-05T02:03:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 129 # Comments: 77",
+      "date": "2026-12-05T01:56:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 69 # Comments: 36",
+      "date": "2026-12-05T01:48:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 28 # Comments: 20",
+      "date": "2026-12-05T01:02:50.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 366 # Comments: 151",
+      "date": "2026-12-05T00:32:42.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-05T00:28:37.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 188 # Commen",
+      "date": "2026-12-04T22:28:51.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https:",
+      "date": "2026-12-04T22:12:40.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 127 # Comments: 17",
+      "date": "2026-12-04T22:01:24.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/i",
+      "date": "2026-12-04T21:25:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "link": "https://artificialanalysis.ai/models/minimax-m4",
+      "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 55 # Comments: 28",
+      "date": "2026-12-04T20:35:27.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "link": "https://github.com/needlestack/lest-c64",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 114 # Comments: 41",
+      "date": "2026-12-04T19:33:25.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 160 #",
+      "date": "2026-12-04T19:32:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Rust (game) is being rewritten in C#",
+      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 99 # Comments: 120",
+      "date": "2026-12-04T18:57:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 13",
+      "date": "2026-12-04T18:28:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=5076",
+      "date": "2026-12-04T18:12:51.000Z"
+    },
     {
       "source": "AI 前线",
       "tag": "ai",
@@ -8,6 +184,38 @@
       "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-04T18:11:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 334 # Comments: 189",
+      "date": "2026-12-04T18:03:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Open Source Volumetric Capture",
+      "link": "https://ritmps.github.io/chumps/",
+      "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 142 # Comments: 1",
+      "date": "2026-12-04T18:01:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycomb",
+      "date": "2026-12-04T17:56:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 421 # Comments: 318",
+      "date": "2026-12-04T17:48:54.000Z"
     },
     {
       "source": "AI 前线",
@@ -18,6 +226,22 @@
       "date": "2026-12-04T17:21:24.000Z"
     },
     {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Bernie Sanders 呼吁对亿万富翁征税",
+      "link": "https://www.solidot.org/story?sid=86083",
+      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95",
+      "date": "2026-12-04T17:06:06.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The spectrum between coding and vibe coding",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 173 # Comments: 104",
+      "date": "2026-12-04T16:33:53.000Z"
+    },
+    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
@@ -26,12 +250,36 @@
       "date": "2026-12-04T16:16:12.000Z"
     },
     {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "link": "https://www.solidot.org/story?sid=86082",
+      "summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（A",
+      "date": "2026-12-04T15:55:49.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "全球暖化增加闪电的频率",
+      "link": "https://www.solidot.org/story?sid=86081",
+      "summary": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一",
+      "date": "2026-12-04T15:17:22.000Z"
+    },
+    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
       "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-04T15:17:03.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "英国 AI 大臣建议英国人开设两个银行账号",
+      "link": "https://www.solidot.org/story?sid=86080",
+      "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也",
+      "date": "2026-12-04T14:17:16.000Z"
     },
     {
       "source": "AI 前线",
@@ -114,14 +362,6 @@
       "date": "2026-12-04T09:50:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "An OS with no threads: The Actor Model",
-      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 70 # Comments: 18",
-      "date": "2026-12-04T09:34:13.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "亚马逊限制销售 AI 玩具",
@@ -136,14 +376,6 @@
       "link": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-04T09:30:07.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 ",
-      "date": "2026-12-04T09:15:31.000Z"
     },
     {
       "source": "爱范儿",
@@ -178,22 +410,6 @@
       "date": "2026-12-04T07:33:24.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Avoiding embarrassment is getting expensive",
-      "link": "https://tornikeo.com/avoiding-embarrassment/",
-      "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 123 # Comments: 69",
-      "date": "2026-12-04T07:29:18.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 200 # Comments:",
-      "date": "2026-12-04T07:24:44.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
@@ -226,76 +442,12 @@
       "date": "2026-12-04T06:43:09.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Future of Software Is Open Source",
-      "link": "https://bexx.io/post/future-of-software-is-open-source/",
-      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 119 # Comments: 83",
-      "date": "2026-12-04T06:34:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 291 # Co",
-      "date": "2026-12-04T05:16:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Plain Text Accounting",
-      "link": "https://plaintextaccounting.org/",
-      "summary": "Article URL: https://plaintextaccounting.org/ Comments URL: https://news.ycombinator.com/item?id=50756452 Points: 37 # Comments: 4",
-      "date": "2026-12-04T04:29:23.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 104 # Comment",
-      "date": "2026-12-04T04:17:06.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 250 # Com",
-      "date": "2026-12-04T04:14:12.000Z"
-    },
-    {
       "source": "少数派",
       "tag": "tech",
       "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
       "link": "https://sspai.com/post/119956",
       "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
       "date": "2026-12-04T03:06:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Qwen4-35B-A3B",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 766 # Comments: 173",
-      "date": "2026-12-04T02:12:12.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 1",
-      "date": "2026-12-04T01:49:01.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-princ",
-      "date": "2026-12-04T00:55:48.000Z"
     },
     {
       "source": "少数派",
@@ -322,14 +474,6 @@
       "date": "2026-12-04T00:08:05.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp Commen",
-      "date": "2026-12-03T23:09:47.000Z"
-    },
-    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
@@ -346,100 +490,12 @@
       "date": "2026-12-03T21:42:25.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item",
-      "date": "2026-12-03T21:41:18.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Honeypots that hack the hacking agent back",
-      "link": "https://github.com/NebuSec/ArtexPot",
-      "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 109 # Comments: 28",
-      "date": "2026-12-03T21:20:34.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 349 # Commen",
-      "date": "2026-12-03T20:30:54.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50",
-      "date": "2026-12-03T20:15:19.000Z"
-    },
-    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
       "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-03T18:34:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Flux 3.1 Image",
-      "link": "https://bfl.ai/blog/flux-3-1",
-      "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 162 # Comments: 50",
-      "date": "2026-12-03T18:30:20.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 449 # Comments: 81",
-      "date": "2026-12-03T18:29:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Prelude 9B open European model",
-      "link": "https://openeurollm.eu/blog/prelude-announcement",
-      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 914 # Comments: 235",
-      "date": "2026-12-03T17:32:51.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
-      "link": "https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T17:16:52.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
-      "link": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T16:58:13.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "代理成本管理和持续优化",
-      "link": "https://www.infoq.cn/article/GCmx8Ib70Hzi3EuYqMug?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T16:47:56.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
-      "link": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T16:33:07.000Z"
     },
     {
       "source": "爱范儿",
@@ -570,30 +626,6 @@
       "date": "2026-12-03T07:52:47.000Z"
     },
     {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
-      "link": "https://www.solidot.org/story?sid=86062",
-      "summary": "币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师",
-      "date": "2026-12-03T07:05:41.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "NSA 建议立即转向后量子加密",
-      "link": "https://www.solidot.org/story?sid=86060",
-      "summary": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长",
-      "date": "2026-12-03T05:47:58.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "小行星 Bennu 发现含磷化合物",
-      "link": "https://www.solidot.org/story?sid=86059",
-      "summary": "研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已",
-      "date": "2026-12-03T05:10:05.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
@@ -640,14 +672,6 @@
       "link": "https://sspai.com/post/119930",
       "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
       "date": "2026-12-02T23:35:33.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "玩家在 Steam 上减少原价购买游戏",
-      "link": "https://www.solidot.org/story?sid=86058",
-      "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 St",
-      "date": "2026-12-02T16:49:38.000Z"
     },
     {
       "source": "爱范儿",
@@ -704,30 +728,6 @@
       "link": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-02T04:12:28.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
-      "link": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "究竟会是美好重现还是东施效颦？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-02T02:21:39.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
-      "link": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "再见，股神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-02T01:50:37.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
-      "link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fold 涨价 1000 元，起售价调至 11999 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-01T23:51:55.000Z"
     },
     {
       "source": "阮一峰的网络日志",
