@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-05T05:23:59.052Z",
+  "generatedAt": "2026-12-06T04:59:33.769Z",
   "items": [
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-06T11:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-06T10:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-06T10:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://ne",
+      "date": "2026-12-06T04:38:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 23 # Comments: 2",
+      "date": "2026-12-06T04:03:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Practical Quantum Safe Bitcoin",
+      "link": "https://github.com/EspressoSystems/PQSB",
+      "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 12 # Comments: 7",
+      "date": "2026-12-06T03:01:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 25 # Comments: 1",
+      "date": "2026-12-06T02:30:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://ne",
+      "date": "2026-12-06T02:14:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 65 # Comments: 13",
+      "date": "2026-12-06T02:03:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
+      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 87 # Comments: 23",
+      "date": "2026-12-06T00:37:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 186 # Comments: ",
+      "date": "2026-12-06T00:06:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "link": "https://ghollbeck.github.io/claude-coke-blog/",
+      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 30 # Comments: 20",
+      "date": "2026-12-06T00:06:27.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+      "link": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-05T23:42:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Secret Elliptic Curveballs",
+      "link": "https://www.netmeister.org/blog/curveballs.html",
+      "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 49 # Comments: 11",
+      "date": "2026-12-05T23:29:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 99 # Comments: 28",
+      "date": "2026-12-05T23:13:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comme",
+      "date": "2026-12-05T22:28:18.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 285 # Comments: 100",
+      "date": "2026-12-05T21:37:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?",
+      "date": "2026-12-05T21:37:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 235 # Comments: 47",
+      "date": "2026-12-05T21:31:51.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "I'm archiving the GTK bindings",
+      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 71 # Commen",
+      "date": "2026-12-05T21:14:57.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Science fiction for people who hate science fiction",
+      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/ite",
+      "date": "2026-12-05T21:10:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Cryptography rumors are getting more specific",
+      "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 144 # Comments: 113",
+      "date": "2026-12-05T20:59:58.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 172 # Comments: 133",
+      "date": "2026-12-05T19:30:07.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 192 # Comments: 31",
+      "date": "2026-12-05T19:12:56.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "鸿蒙星光盛典把排面留给伙伴",
+      "link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-05T15:42:51.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "比特币币值跌至 4.1 万美元左右",
+      "link": "https://www.solidot.org/story?sid=86088",
+      "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特",
+      "date": "2026-12-05T14:02:35.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "天问二号完成首次小行星采样",
+      "link": "https://www.solidot.org/story?sid=86087",
+      "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。",
+      "date": "2026-12-05T13:30:48.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "加州居民有权要求与大公司的真人客服对话",
+      "link": "https://www.solidot.org/story?sid=86086",
+      "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司",
+      "date": "2026-12-05T13:13:29.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+      "link": "https://www.solidot.org/story?sid=86085",
+      "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P",
+      "date": "2026-12-05T12:52:41.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+      "link": "https://www.solidot.org/story?sid=86084",
+      "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他",
+      "date": "2026-12-05T11:21:36.000Z"
+    },
     {
       "source": "AI 前线",
       "tag": "ai",
@@ -34,20 +274,28 @@
       "date": "2026-12-05T10:00:00.000Z"
     },
     {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "link": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "summary": "[......] 查看全文 本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+      "date": "2026-12-05T09:01:11.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "link": "https://sspai.com/post/120053",
+      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
+      "date": "2026-12-05T07:57:37.000Z"
+    },
+    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
       "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-05T04:00:48.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-      "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html Comments URL: https://news.ycombinator.com/item?id=50770069 Points: 28 ",
-      "date": "2026-12-05T03:53:54.000Z"
     },
     {
       "source": "爱范儿",
@@ -58,38 +306,6 @@
       "date": "2026-12-05T02:03:35.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 129 # Comments: 77",
-      "date": "2026-12-05T01:56:13.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "link": "https://tinybrowser.ericc.ch/",
-      "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 69 # Comments: 36",
-      "date": "2026-12-05T01:48:41.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "link": "https://andonlabs.com/evals/mmm-bench",
-      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 28 # Comments: 20",
-      "date": "2026-12-05T01:02:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
-      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 366 # Comments: 151",
-      "date": "2026-12-05T00:32:42.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -98,124 +314,12 @@
       "date": "2026-12-05T00:28:37.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 188 # Commen",
-      "date": "2026-12-04T22:28:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https:",
-      "date": "2026-12-04T22:12:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 127 # Comments: 17",
-      "date": "2026-12-04T22:01:24.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/i",
-      "date": "2026-12-04T21:25:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "link": "https://artificialanalysis.ai/models/minimax-m4",
-      "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 55 # Comments: 28",
-      "date": "2026-12-04T20:35:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 114 # Comments: 41",
-      "date": "2026-12-04T19:33:25.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 160 #",
-      "date": "2026-12-04T19:32:35.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Rust (game) is being rewritten in C#",
-      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 99 # Comments: 120",
-      "date": "2026-12-04T18:57:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 13",
-      "date": "2026-12-04T18:28:08.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=5076",
-      "date": "2026-12-04T18:12:51.000Z"
-    },
-    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
       "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-04T18:11:03.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 334 # Comments: 189",
-      "date": "2026-12-04T18:03:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Open Source Volumetric Capture",
-      "link": "https://ritmps.github.io/chumps/",
-      "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 142 # Comments: 1",
-      "date": "2026-12-04T18:01:59.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycomb",
-      "date": "2026-12-04T17:56:12.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "link": "https://blesswrong.com",
-      "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 421 # Comments: 318",
-      "date": "2026-12-04T17:48:54.000Z"
     },
     {
       "source": "AI 前线",
@@ -232,14 +336,6 @@
       "link": "https://www.solidot.org/story?sid=86083",
       "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95",
       "date": "2026-12-04T17:06:06.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "The spectrum between coding and vibe coding",
-      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 173 # Comments: 104",
-      "date": "2026-12-04T16:33:53.000Z"
     },
     {
       "source": "AI 前线",
@@ -474,30 +570,6 @@
       "date": "2026-12-04T00:08:05.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T21:47:44.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "企业 AI 的下一场硬仗，在数据层",
-      "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T21:42:25.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
-      "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-03T18:34:15.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
@@ -570,22 +642,6 @@
       "date": "2026-12-03T11:58:40.000Z"
     },
     {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "中国游戏市场收入今年预计突破 3700 亿",
-      "link": "https://www.solidot.org/story?sid=86067",
-      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比",
-      "date": "2026-12-03T10:06:45.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-      "link": "https://www.solidot.org/story?sid=86066",
-      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的",
-      "date": "2026-12-03T09:41:36.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
@@ -594,36 +650,12 @@
       "date": "2026-12-03T09:31:39.000Z"
     },
     {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "科学家发现能抑制食欲的新物质",
-      "link": "https://www.solidot.org/story?sid=86065",
-      "summary": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发表在《细胞》（Cel",
-      "date": "2026-12-03T08:58:48.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "《堡垒之夜》支持 Linux",
-      "link": "https://www.solidot.org/story?sid=86064",
-      "summary": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒",
-      "date": "2026-12-03T08:47:51.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
       "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-03T08:05:08.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-      "link": "https://www.solidot.org/story?sid=86063",
-      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等",
-      "date": "2026-12-03T07:52:47.000Z"
     },
     {
       "source": "爱范儿",
@@ -696,38 +728,6 @@
       "link": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "是智能怀表，还是电子宠物？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-02T09:44:03.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "link": "https://sspai.com/post/119918",
-      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
-      "date": "2026-12-02T09:31:00.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
-      "link": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "旗舰模型也要卷能效比 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-02T09:01:18.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "入门到精通：从今天开始成为感冒专家",
-      "link": "https://sspai.com/post/84574",
-      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
-      "date": "2026-12-02T06:55:00.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
-      "link": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-02T04:12:28.000Z"
     },
     {
       "source": "阮一峰的网络日志",
