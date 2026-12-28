@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-27T03:38:27.753Z",
+  "generatedAt": "2026-12-28T04:00:16.372Z",
   "items": [
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-28T11:15:36.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "link": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-28T10:50:43.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "link": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-28T10:45:38.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-28T02:00:38.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+      "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-28T00:00:56.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "link": "https://sspai.com/post/121734",
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错",
+      "date": "2026-12-27T23:21:09.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-27T20:26:01.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "link": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-27T20:21:43.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "终极剧透！2026 龙蜥操作系统大会全议程硬核来袭",
+      "link": "https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f?utm_source=rss&utm_medium=article",
+      "summary": "全议程公布。 点击查看原文>",
+      "date": "2026-12-27T13:52:55.000Z"
+    },
     {
       "source": "AI 前线",
       "tag": "ai",
@@ -16,6 +88,14 @@
       "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
       "summary": "点击查看原文>",
       "date": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "link": "https://sspai.com/post/121442",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
+      "date": "2026-12-27T07:30:07.000Z"
     },
     {
       "source": "爱范儿",
@@ -346,30 +426,6 @@
       "date": "2026-12-25T16:00:00.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
-      "link": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T15:30:33.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
-      "link": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T15:27:51.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-      "link": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T15:21:09.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "肯德基日本 1700 万 App 会员信息泄漏",
@@ -378,36 +434,12 @@
       "date": "2026-12-25T15:09:44.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
-      "link": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T15:00:00.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
       "link": "https://www.solidot.org/story?sid=86257",
       "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 ",
       "date": "2026-12-25T14:59:16.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
-      "link": "https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T14:04:19.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
-      "link": "https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-25T14:00:00.000Z"
     },
     {
       "source": "爱范儿",
@@ -594,6 +626,14 @@
       "date": "2026-12-24T10:02:43.000Z"
     },
     {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "史上最强宾利来了！全新 Supersports 发布，正经 V8「大后超」",
+      "link": "https://www.ifanr.com/1704783?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "性能和定制，仍然是宾利维持品牌价值的两条路线。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-24T09:59:43.000Z"
+    },
+    {
       "source": "Solidot",
       "tag": "tech",
       "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
@@ -688,46 +728,6 @@
       "link": "https://sspai.com/post/121024",
       "summary": "祝你能找到内心当中的平和与安宁。查看全文",
       "date": "2026-12-24T03:08:02.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "link": "https://sspai.com/post/121384",
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文",
-      "date": "2026-12-24T00:33:12.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
-      "link": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多",
-      "date": "2026-12-24T00:25:58.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-      "link": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-23T11:01:20.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
-      "link": "https://www.ifanr.com/1704306?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "坏了，路上怎么有蝙蝠侠。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-23T10:29:07.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "link": "https://sspai.com/post/120381",
-      "summary": "目标就是用来实现的。计划就是用来完成的。查看全文",
-      "date": "2026-12-23T09:31:30.000Z"
     },
     {
       "source": "阮一峰的网络日志",
