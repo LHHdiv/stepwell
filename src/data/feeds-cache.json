@@ -1,6 +1,358 @@
 {
-  "generatedAt": "2026-12-31T04:29:49.937Z",
+  "generatedAt": "2027-01-01T04:46:14.567Z",
   "items": [
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "link": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2027-01-01T11:00:00.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+      "link": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 3 # Comments: 0",
+      "date": "2027-01-01T04:28:53.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went",
+      "date": "2027-01-01T02:45:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Prime Curious 2027",
+      "link": "https://t5k.org/curios/page.php?number_id=6053386",
+      "summary": "Article URL: https://t5k.org/curios/page.php?number_id=6053386 Comments URL: https://news.ycombinator.com/item?id=51141760 Points: 10 # Comments: 1",
+      "date": "2027-01-01T02:06:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The Rest Is Noise",
+      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "summary": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 13 # Comments: 1",
+      "date": "2027-01-01T01:23:40.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "link": "https://opengamemaster.com/",
+      "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 30 # Comments: 19",
+      "date": "2027-01-01T01:22:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 29 # Co",
+      "date": "2027-01-01T01:13:03.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2027-01-01T00:35:20.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 68 # Comments: 2",
+      "date": "2027-01-01T00:33:49.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2027-01-01T00:12:00.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "link": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T23:50:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "We made a singular update to our math repo",
+      "link": "https://twitter.com/danintheory/status/2138766014485864878",
+      "summary": "Article URL: https://twitter.com/danintheory/status/2138766014485864878 Comments URL: https://news.ycombinator.com/item?id=51140416 Points: 11 # Comments: 0",
+      "date": "2026-12-31T23:49:51.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "What do people do all day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 284 # Commen",
+      "date": "2026-12-31T23:45:18.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+      "link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T23:00:30.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T22:53:46.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+      "link": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T22:44:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its",
+      "date": "2026-12-31T22:33:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 115 # Comments: 37",
+      "date": "2026-12-31T22:28:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombina",
+      "date": "2026-12-31T22:05:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "summary": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https",
+      "date": "2026-12-31T22:05:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderl",
+      "date": "2026-12-31T22:05:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 116 # Comments: 4",
+      "date": "2026-12-31T21:41:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 809 # Comments: 587",
+      "date": "2026-12-31T20:43:39.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "link": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T19:18:43.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "link": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T19:18:24.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "link": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T19:04:31.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 31 # Comments: 13",
+      "date": "2026-12-31T19:00:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 10 # Comments: 0",
+      "date": "2026-12-31T18:36:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 684 # Comments: 171",
+      "date": "2026-12-31T18:35:42.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "link": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T18:16:37.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "link": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T18:08:15.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
+      "link": "https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T17:54:12.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
+      "link": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T17:23:50.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+      "link": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T16:30:43.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "tag": "ai",
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https:",
+      "date": "2026-12-31T16:22:24.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "4chan 全站限制色情内容",
+      "link": "https://www.solidot.org/story?sid=86312",
+      "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多",
+      "date": "2026-12-31T15:10:56.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "职业经理人担任 CEO 的企业更可能降低薪水",
+      "link": "https://www.solidot.org/story?sid=86311",
+      "summary": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并",
+      "date": "2026-12-31T15:02:51.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+      "link": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T14:48:57.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+      "link": "https://www.solidot.org/story?sid=86310",
+      "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 S",
+      "date": "2026-12-31T14:45:37.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "link": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T14:00:00.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "卫星图像展示厄尔尼诺的全球影响",
+      "link": "https://www.solidot.org/story?sid=86308",
+      "summary": "正在发生的厄尔尼诺现象被认为是有记录以来最强的，其影响在卫星图像中也清晰可见。在厄尔尼诺现象期间，温暖的海水会在东太平洋聚集。这会导致世界一部分地区干旱加剧，另一部分地区降雨量增加，同时也推高了全球气温。在气候变化的影响叠加下，厄尔尼诺现象可能会使 2027 年成为有记录以来最热的一年。NASA 卫星的监视显示，中太平",
+      "date": "2026-12-31T13:20:17.000Z"
+    },
+    {
+      "source": "AI 前线",
+      "tag": "ai",
+      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+      "link": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "date": "2026-12-31T13:00:00.000Z"
+    },
     {
       "source": "AI 前线",
       "tag": "ai",
@@ -18,6 +370,30 @@
       "date": "2026-12-31T11:22:11.000Z"
     },
     {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "link": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "逃离数字，买回「麻烦」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T11:20:30.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "荷兰拒绝 AI 眼镜",
+      "link": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T11:10:08.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "link": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T11:05:04.000Z"
+    },
+    {
       "source": "AI 前线",
       "tag": "ai",
       "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
@@ -26,28 +402,68 @@
       "date": "2026-12-31T11:00:00.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
-      "link": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-31T10:40:21.000Z"
+      "source": "少数派",
+      "tag": "tech",
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/122084",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "date": "2026-12-31T10:29:45.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
-      "link": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-31T10:00:00.000Z"
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "朗兰兹纲领可能已部分解决",
+      "link": "https://www.solidot.org/story?sid=86305",
+      "summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数",
+      "date": "2026-12-31T10:16:43.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
-      "link": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-31T09:00:00.000Z"
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+      "link": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "独一无二的车王，和他独一无二的车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T08:41:45.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
+      "link": "https://www.solidot.org/story?sid=86304",
+      "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术",
+      "date": "2026-12-31T08:18:49.000Z"
+    },
+    {
+      "source": "少数派",
+      "tag": "tech",
+      "title": "告别 2026，用这些数据回顾这一年",
+      "link": "https://sspai.com/post/121840",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+      "date": "2026-12-31T07:58:46.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+      "link": "https://www.solidot.org/story?sid=86303",
+      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普",
+      "date": "2026-12-31T07:14:19.000Z"
+    },
+    {
+      "source": "Solidot",
+      "tag": "tech",
+      "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+      "link": "https://www.solidot.org/story?sid=86302",
+      "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本",
+      "date": "2026-12-31T06:30:42.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T06:27:24.000Z"
     },
     {
       "source": "爱范儿",
@@ -84,26 +500,18 @@
     {
       "source": "爱范儿",
       "tag": "tech",
+      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "link": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-31T02:22:32.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
       "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
       "link": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "大势所趋。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-31T01:48:48.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 64 # Comments: 29",
-      "date": "2026-12-31T01:19:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id",
-      "date": "2026-12-31T01:14:32.000Z"
     },
     {
       "source": "少数派",
@@ -122,174 +530,6 @@
       "date": "2026-12-31T00:13:44.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "summary": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 73 # Comments: 33",
-      "date": "2026-12-30T23:00:52.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 407 # Comments: 250",
-      "date": "2026-12-30T22:47:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 61 # Comments: 39",
-      "date": "2026-12-30T22:37:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptogra",
-      "date": "2026-12-30T22:10:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 130 # Co",
-      "date": "2026-12-30T22:09:49.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "link": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T20:30:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "RSS is the modern web at a more sensible pace",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51",
-      "date": "2026-12-30T20:12:23.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Terminal Graphics Kit",
-      "link": "https://www.tgk.dev/",
-      "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 132 # Comments: 67",
-      "date": "2026-12-30T19:51:05.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "summary": "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 68 # Comments: 24",
-      "date": "2026-12-30T18:58:40.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
-      "link": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T18:31:13.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
-      "link": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T18:15:58.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Commen",
-      "date": "2026-12-30T18:09:34.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "link": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T18:07:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=5112",
-      "date": "2026-12-30T17:52:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/",
-      "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 359 # Comments: 221",
-      "date": "2026-12-30T17:21:28.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "AI 说“做完了”，客户凭什么付钱？",
-      "link": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T17:16:40.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
-      "link": "https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T17:12:55.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1005 # Comments: 472",
-      "date": "2026-12-30T16:50:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombina",
-      "date": "2026-12-30T16:38:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 844 # Comments: 182",
-      "date": "2026-12-30T16:38:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md",
-      "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 454 # Comments: 143",
-      "date": "2026-12-30T16:34:35.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "哈勃发现一颗正被母星磁虹吸的行星",
@@ -306,76 +546,12 @@
       "date": "2026-12-30T15:40:32.000Z"
     },
     {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Who gets the moon's radio spectrum?",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "summary": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 79 # Comments: 55",
-      "date": "2026-12-30T15:06:49.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "生活没有那么多大事，但每一件小事都值得好好拍",
       "link": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-30T14:59:33.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "AI 时代，我们该如何守住人类的主体性",
-      "link": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T14:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinat",
-      "date": "2026-12-30T13:37:33.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-      "link": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T13:00:00.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
-      "link": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T12:00:00.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
-      "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T11:04:22.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
-      "link": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T11:00:59.000Z"
-    },
-    {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
-      "link": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T11:00:00.000Z"
     },
     {
       "source": "Solidot",
@@ -402,28 +578,12 @@
       "date": "2026-12-30T10:01:12.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
-      "link": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-30T10:00:00.000Z"
-    },
-    {
       "source": "爱范儿",
       "tag": "tech",
       "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
       "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "国产实时交互 AI 又进化了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "date": "2026-12-30T09:41:53.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "tag": "ai",
-      "title": "Why I love Julia",
-      "link": "https://blog.ofdisorder.de/blogs/006.html",
-      "summary": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 92 # Comments: 33",
-      "date": "2026-12-30T09:22:20.000Z"
     },
     {
       "source": "Solidot",
@@ -448,6 +608,14 @@
       "link": "https://www.solidot.org/story?sid=86295",
       "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音",
       "date": "2026-12-30T07:43:47.000Z"
+    },
+    {
+      "source": "爱范儿",
+      "tag": "tech",
+      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "link": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "date": "2026-12-30T07:32:19.000Z"
     },
     {
       "source": "Solidot",
@@ -522,22 +690,6 @@
       "date": "2026-12-29T23:54:14.000Z"
     },
     {
-      "source": "AI 前线",
-      "tag": "ai",
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "link": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
-      "summary": "点击查看原文>",
-      "date": "2026-12-29T17:15:11.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
-      "link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "手机、家电即将退场，想买要趁早 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T16:01:40.000Z"
-    },
-    {
       "source": "Solidot",
       "tag": "tech",
       "title": "世界最大光学望远镜完成首次圆顶半圈转动",
@@ -562,164 +714,12 @@
       "date": "2026-12-29T14:45:10.000Z"
     },
     {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
-      "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "好开需要试过才懂，但快不需要解释。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T13:29:03.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
-      "link": "https://www.solidot.org/story?sid=86289",
-      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmi",
-      "date": "2026-12-29T13:16:11.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "拒绝退休的 NetBSD",
-      "link": "https://www.solidot.org/story?sid=86288",
-      "summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD",
-      "date": "2026-12-29T12:53:21.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "LinkedIn 变成约会平台",
-      "link": "https://www.solidot.org/story?sid=86287",
-      "summary": "职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一",
-      "date": "2026-12-29T10:10:06.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "《城市之光》将进入公有领域",
-      "link": "https://www.solidot.org/story?sid=86285",
-      "summary": "每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公",
-      "date": "2026-12-29T09:20:38.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
-      "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T09:15:40.000Z"
-    },
-    {
       "source": "少数派",
       "tag": "tech",
       "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
       "link": "https://sspai.com/post/121846",
       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
       "date": "2026-12-29T09:03:00.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
-      "link": "https://www.solidot.org/story?sid=86284",
-      "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动",
-      "date": "2026-12-29T08:51:39.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
-      "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "农业的未来也需要机械化智能化。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T08:24:38.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "MIT 工程师将塑料垃圾变成食品原料",
-      "link": "https://www.solidot.org/story?sid=86283",
-      "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强",
-      "date": "2026-12-29T07:29:34.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
-      "link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "国产算力的新家底 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T07:00:11.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-      "link": "https://sspai.com/post/121807",
-      "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
-      "date": "2026-12-29T06:23:05.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "Linux Man pages 再次因缺乏资金停止维护",
-      "link": "https://www.solidot.org/story?sid=86282",
-      "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相",
-      "date": "2026-12-29T06:04:36.000Z"
-    },
-    {
-      "source": "Solidot",
-      "tag": "tech",
-      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-      "link": "https://www.solidot.org/story?sid=86281",
-      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osm",
-      "date": "2026-12-29T05:37:33.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
-      "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T04:00:51.000Z"
-    },
-    {
-      "source": "少数派",
-      "tag": "tech",
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-      "link": "https://sspai.com/post/120982",
-      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
-      "date": "2026-12-29T02:39:23.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-      "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T02:07:36.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
-      "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-29T00:41:46.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
-      "link": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-28T12:35:35.000Z"
-    },
-    {
-      "source": "爱范儿",
-      "tag": "tech",
-      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-      "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "date": "2026-12-28T11:50:33.000Z"
     },
     {
       "source": "阮一峰的网络日志",
